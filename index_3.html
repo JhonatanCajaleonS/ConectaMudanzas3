@@ -1,0 +1,754 @@
+<!--
+    Conecta Mudanzas - Landing Page
+    
+    Estructura general del documento:
+    1. Head: Meta tags, título y enlaces a recursos externos
+    2. Header: Barra de navegación con logo y menú
+    3. Hero Section: Banner principal con CTA
+    4. Service Calculator: Calculadora de costos
+    5. Features: Características principales del servicio
+    6. Process Flow: Pasos del proceso de mudanza
+    7. How it Works: Beneficios del servicio
+    8. Testimonials: Opiniones de clientes
+    9. FAQ: Preguntas frecuentes
+    10. CTA Section: Llamado a la acción final
+    11. Footer: Información de contacto y enlaces
+    12. Modals: Ventanas modales para registro/login y QR
+-->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Meta tags para SEO y responsividad -->
+    <meta charset="UTF-8"> <!-- Define la codificación de caracteres del documento -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Asegura que la página se vea bien en todos los dispositivos -->
+    <title>Conecta Mudanzas - Servicios de Mudanza Confiables</title> <!-- Título que aparece en la pestaña del navegador -->
+    <!-- Enlace a la librería de iconos Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> 
+    <!-- Enlace a la hoja de estilos principal -->
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <!-- Header: Contiene el logo, la navegación principal y los botones de autenticación -->
+    <header>
+        <div class="container header-container">
+            <!-- Logo de la empresa -->
+            <div class="logo">
+                <i class="fas fa-truck-moving"></i>
+                <span>Conecta Mudanzas</span>
+            </div>
+            <!-- Enlaces de navegación principal -->
+            <div class="nav-links">
+                <a href="#process">Nuestro Proceso</a>
+                <a href="#features">Servicios</a>
+                <a href="#testimonials">Testimonios</a>
+                <a href="#faq">Preguntas Frecuentes</a>
+            </div>
+            <!-- Botones para iniciar sesión y registrarse -->
+            <div class="auth-buttons">
+                <a href="Login.html" class="btn btn-outline">Iniciar Sesión</a>
+                <a href="Register.html" class="btn btn-primary">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section: Sección principal de bienvenida con un llamado a la acción -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Mudanzas Simples, Rápidas y Confiables</h1>
+            <p>Conectamos clientes con proveedores verificados. Tu tranquilidad es nuestra prioridad en cada mudanza.</p>
+        </div>
+
+        <!-- Hero CTA (Llamado a la acción): Botones para descargar la app o registrarse en la web -->
+        <div class="hero-cta container">
+            <button class="btn btn-download" id="qrBtn">Descarga la app</button>
+            <a href="Register.html" class="btn btn-web">Solicita desde la web</a>
+        </div>
+    </section>
+
+    <!-- Service Calculator: Formulario para que los usuarios estimen el costo de su mudanza -->
+    <div class="container">
+        <div class="service-calculator">
+            <h2 class="calculator-title">Calcula el costo de tu mudanza</h2>
+            <form class="calculator-form">
+                <div class="form-group">
+                    <label for="origin">Origen</label>
+                    <input type="text" id="origin" class="form-control" placeholder="Dirección de origen">
+                </div>
+                <div class="form-group">
+                    <label for="destination">Destino</label>
+                    <input type="text" id="destination" class="form-control" placeholder="Dirección de destino">
+                </div>
+                <div class="form-group">
+                    <label for="date">Fecha de mudanza</label>
+                    <input type="date" id="date" class="form-control">
+                </div>
+                <div class="form-group">
+                    <label for="volume">Volumen aproximado</label>
+                    <select id="volume" class="form-control">
+                        <option value="">Selecciona el volumen</option>
+                        <option value="small">Pequeño (Estudio/1 habitación)</option>
+                        <option value="medium">Mediano (2-3 habitaciones)</option>
+                        <option value="large">Grande (Casa completa)</option>
+                    </select>
+                </div>
+                <button type="button" class="calculate-btn">Calcular Precio</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Features Section: Muestra los diferentes servicios ofrecidos -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestros Servicios</h2>
+                <p>Ofrecemos soluciones completas de mudanza respaldadas por años de experiencia</p>
+            </div>
+            <div class="features-grid">
+                <!-- Tarjeta de Servicio: Mudanzas Residenciales -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Mudanzas Residenciales</h3>
+                    <p>Traslado seguro y eficiente de tus pertenencias con el más alto nivel de cuidado y profesionalismo.</p>
+                </div>
+                <!-- Tarjeta de Servicio: Mudanzas Corporativas -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Mudanzas Corporativas</h3>
+                    <p>Soluciones logísticas completas para empresas con planificación detallada y ejecución impecable.</p>
+                </div>
+                <!-- Tarjeta de Servicio: Almacenamiento -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-warehouse"></i>
+                    </div>
+                    <h3>Almacenamiento Seguro</h3>
+                    <p>Instalaciones de almacenamiento climatizadas y vigiladas para tus pertenencias más valiosas.</p>
+                </div>
+                <!-- Tarjeta de Servicio: Embalaje -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-people-carry"></i>
+                    </div>
+                    <h3>Servicios de Embalaje</h3>
+                    <p>Materiales premium y técnicas profesionales para proteger tus objetos de valor durante el transporte.</p>
+                </div>
+                <!-- Tarjeta de Servicio: Seguro -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Seguro Integral</h3>
+                    <p>Cobertura completa para tu tranquilidad durante todo el proceso de mudanza.</p>
+                </div>
+                <!-- Tarjeta de Servicio: Montaje de Muebles -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Montaje de Muebles</h3>
+                    <p>Desmontaje y montaje profesional de muebles para ahorrarte tiempo y esfuerzo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Flow Section: Explica el proceso de contratación del servicio en 10 pasos -->
+    <section class="process-flow-section" id="process">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestro Proceso Paso a Paso</h2>
+                <p>Así de simple es realizar tu mudanza con Conecta Mudanzas</p>
+            </div>
+            <div class="process-flow">
+
+                <!-- Paso 1 -->
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <img src="paso_1.jpg" alt="Paso 1: Registro" class="step-image">
+                    <div class="step-content">
+                        <h3 class="step-title">Registro / Inicio de Sesión</h3>
+                        <p class="step-description">Crea tu cuenta con correo y DNI o inicia sesión de forma rápida y segura.</p>
+                    </div>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <img src="paso_2.jpg" alt="Paso 2: Ingreso de Datos" class="step-image">
+                    <div class="step-content">
+                        <h3 class="step-title">Ingreso de Datos</h3>
+                        <p class="step-description">Completa el formulario con origen, destino y objetos, incluyendo ayudas como "1 cama = 1.2 m³" para facilitar el cálculo.</p>
+                    </div>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <img src="paso_3.jpg" alt="Paso 3: Cotización Automática" class="step-image">
+                    <div class="step-content">
+                        <h3 class="step-title">Cotización Automática</h3>
+                        <p class="step-description">La plataforma calcula el precio en segundos según distancia, volumen y servicios adicionales.</p>
+                    </div>
+                </div>
+
+                <!-- Paso 4 -->
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <img src="paso_4.jpg" alt="Paso 4: Comparador de Proveedores" class="step-image">
+                    <div class="step-content">
+                        <h3 class="step-title">Comparador de Proveedores</h3>
+                        <p class="step-description">Visualiza tarjetas con proveedores verificados: precio, tiempo estimado y calificaciones reales.</p>
+                    </div>
+                </div>
+
+                <!-- Paso 5 -->
+                <div class="process-step">
+                    <div class="step-number">05</div>
+                    <img src="paso_5.jpg" alt="Paso 5: Selección del Proveedor" class="step-image">
+                    <div class="step-content">
+                        <h3 class="step-title">Selección del Proveedor</h3>
+                        <p class="step-description">El cliente elige un proveedor y ve el resumen completo del servicio antes de confirmar.</p>
+                        <div class="step-visual">
+                            <div class="step-visual-title">Pantalla de resumen:</div>
+                            <div class="step-visual-content">
+                                <div class="visual-item">Datos del proveedor seleccionado</div>
+                                <div class="visual-item">Resumen de servicios</div>
+                                <div class="visual-item">Precio final</div>
+                                <div class="visual-item">Botón "Continuar"</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paso 6 -->
+                <div class="process-step">
+                    <div class="step-number">06</div>
+                    <img src="paso_6.jpg" alt="Paso 6: Firma y Pago" class="step-image">
+                    <div class="step-content">
+                        <h3 class="step-title">Firma y Pago</h3>
+                        <p class="step-description">El cliente revisa y acepta los Términos y Condiciones, firma electrónicamente y realiza el pago.</p>
+                        <div class="step-visual">
+                            <div class="step-visual-title">Proceso de firma y pago:</div>
+                            <div class="step-visual-content">
+                                <div class="visual-item">Contrato digital</div>
+                                <div class="visual-item">Checkbox de aceptación</div>
+                                <div class="visual-item">Firma electrónica</div>
+                                <div class="visual-item">Pasarela de pago segura</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paso 7 -->
+                <div class="process-step">
+                    <div class="step-number">07</div>
+                    <img src="paso_7.jpg" alt="Paso 7: Confirmación" class="step-image">
+                    <div class="step-content">
+                        <h3 class="step-title">Confirmación</h3>
+                        <p class="step-description">La plataforma envía confirmación por correo y notificación con los detalles de la orden.</p>
+                        <div class="step-visual">
+                            <div class="step-visual-title">Pantalla de confirmación:</div>
+                            <div class="step-visual-content">
+                                <div class="visual-item">Número de orden</div>
+                                <div class="visual-item">Datos del proveedor</div>
+                                <div class="visual-item">Hora estimada de recojo</div>
+                                <div class="visual-item">Resumen del servicio</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paso 8 -->
+                <div class="process-step">
+                    <div class="step-number">08</div>
+                    <img src="paso_8.jpg" alt="Paso 8: Ejecución y Seguimiento" class="step-image">
+                    <div class="step-content">
+                        <h3 class="step-title">Ejecución y Seguimiento</h3>
+                        <p class="step-description">El proveedor realiza la mudanza y el cliente puede seguir el vehículo en tiempo real.</p>
+                        <div class="step-visual">
+                            <div class="step-visual-title">Pantalla de seguimiento:</div>
+                            <div class="step-visual-content">
+                                <div class="visual-item">Mapa en tiempo real</div>
+                                <div class="visual-item">Ubicación del vehículo</div>
+                                <div class="visual-item">Tiempo estimado de llegada</div>
+                                <div class="visual-item">Chat con el conductor</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paso 9 -->
+                <div class="process-step">
+                    <div class="step-number">09</div>
+                    <img src="paso_9.jpg" alt="Paso 9: Confirmación de Entrega" class="step-image">
+                    <div class="step-content">
+                        <h3 class="step-title">Confirmación de Entrega</h3>
+                        <p class="step-description">El cliente confirma que todo llegó en buen estado, liberando el pago al proveedor.</p>
+                        <div class="step-visual">
+                            <div class="step-visual-title">Pantalla de confirmación:</div>
+                            <div class="step-visual-content">
+                                <div class="visual-item">Botón "Confirmar entrega"</div>
+                                <div class="visual-item">Opción para reportar problemas</div>
+                                <div class="visual-item">Notificación de pago liberado</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paso 10 -->
+                <div class="process-step">
+                    <div class="step-number">10</div>
+                    <img src="paso_10.jpg" alt="Paso 10: Postventa" class="step-image">
+                    <div class="step-content">
+                        <h3 class="step-title">Postventa</h3>
+                        <p class="step-description">El cliente recibe una encuesta de satisfacción y puede realizar reclamos si es necesario.</p>
+                        <div class="step-visual">
+                            <div class="step-visual-title">Proceso postventa:</div>
+                            <div class="step-visual-content">
+                                <div class="visual-item">Encuesta de satisfacción</div>
+                                <div class="visual-item">Sistema de calificación</div>
+                                <div class="visual-item">Formulario de reclamos</div>
+                                <div class="visual-item">Seguimiento de incidencias</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section: Destaca las ventajas clave del servicio -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-title">
+                <h2>¿Por Qué Elegirnos?</h2>
+                <p>Ventajas que nos diferencian de los servicios tradicionales</p>
+            </div>
+            <div class="steps">
+                <!-- Ventaja 1: Rápido -->
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Rápido</h3>
+                    <p>Cotización en menos de 3 minutos</p>
+                </div>
+                <!-- Ventaja 2: Seguro -->
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Seguro</h3>
+                    <p>Proveedores verificados y contratos digitales</p>
+                </div>
+                <!-- Ventaja 3: Transparente -->
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Transparente</h3>
+                    <p>Precios claros sin costos ocultos</p>
+                </div>
+                <!-- Ventaja 4: Soporte -->
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Soporte 24/7</h3>
+                    <p>Atención personalizada durante todo el proceso</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section: Muestra opiniones y calificaciones de clientes -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Lo Que Dicen Nuestros Clientes</h2>
+                <p>Experiencias reales de personas que han confiado en nuestros servicios</p>
+            </div>
+            <div class="testimonials-grid">
+                <!-- Testimonio 1 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Cliente">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>María González</h4>
+                            <p>Mudanza en Lima</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-text">
+                        <p>La experiencia con Conecta Mudanzas fue excepcional. El proceso fue simple y transparente. Pude comparar precios y elegir el proveedor que mejor se adaptaba a mis necesidades. ¡Totalmente recomendado!</p>
+                    </div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <!-- Testimonio 2 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Cliente">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Carlos Rodríguez</h4>
+                            <p>Mudanza de Oficina</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-text">
+                        <p>Como gerente de una pequeña empresa, necesitaba un proveedor confiable para nuestra mudanza de oficina. Conecta Mudanzas superó todas las expectativas con su planificación y ejecución impecable.</p>
+                    </div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+                <!-- Testimonio 3 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">
+                            <img src="https://images.unsplash.com/photo-1544725176-7c40e5a71c5e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Cliente">
+                        </div>
+                        <div class="testimonial-info">
+                            <h4>Ana Martínez</h4>
+                            <p>Mudanza Residencial</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-text">
+                        <p>El proceso fue más fácil de lo que imaginé. Desde la cotización inicial hasta la entrega, todo fue transparente y profesional. Su equipo manejó con cuidado mis objetos más valiosos.</p>
+                    </div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section: Responde a las preguntas más frecuentes de los usuarios -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Preguntas Frecuentes</h2>
+                <p>Resolvemos tus dudas más comunes sobre nuestros servicios</p>
+            </div>
+            <div class="faq-container">
+                <!-- Pregunta 1 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Cuánto cuesta una mudanza en CONECTAMUDANZAS?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>El precio varía según la distancia, volumen y servicios adicionales. Nuestra plataforma calcula automáticamente el precio estimado y recibes múltiples cotizaciones de proveedores para que elijas la mejor opción.</p>
+                    </div>
+                </div>
+                <!-- Pregunta 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Qué pasa si algo se daña durante la mudanza?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Todos nuestros proveedores cuentan con seguro. Si algo se daña, puedes presentar un reclamo a través de la plataforma y nosotros mediamos para asegurar una compensación justa.</p>
+                    </div>
+                </div>
+                <!-- Pregunta 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Cuándo se cobra el servicio?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>El pago se retiene de forma segura cuando confirmas el servicio, pero solo se libera al proveedor una vez que confirmes que la mudanza se completó satisfactoriamente.</p>
+                    </div>
+                </div>
+                <!-- Pregunta 4 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Puedo cancelar o reprogramar mi mudanza?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, puedes cancelar o reprogramar hasta 24 horas antes del servicio sin costo. Las cancelaciones de último minuto pueden tener una penalidad del 20%.</p>
+                    </div>
+                </div>
+                <!-- Pregunta 5 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>¿Los proveedores están verificados?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, todos los proveedores pasan por un proceso de verificación que incluye documentos legales, seguros vigentes y antecedentes. Además, nuestro sistema de calificaciones te muestra las experiencias reales de otros clientes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section: Llamado a la acción final para registrarse como cliente o proveedor -->
+    <section class="cta">
+        <div class="container cta-content">
+            <h2>¿Listo para tu próxima mudanza?</h2>
+            <p>Únete a miles de clientes satisfechos y proveedores certificados en nuestra plataforma</p>
+            <div class="cta-buttons">
+                <a href="Register.html" class="btn btn-secondary">Solicitar Mudanza</a>
+                <a href="Register.html" class="btn btn-light">Ser Proveedor</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer: Pie de página con información de la empresa, enlaces y redes sociales -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <!-- Columna 1: Sobre la empresa y redes sociales -->
+                <div class="footer-column">
+                    <h3>Conecta Mudanzas</h3>
+                    <p>La plataforma de mudanzas más confiable, conectando clientes con proveedores certificados en Lima Metropolitana.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <!-- Columna 2: Enlaces a servicios -->
+                <div class="footer-column">
+                    <h3>Servicios</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Mudanzas Residenciales</a></li>
+                        <li><a href="#">Mudanzas Corporativas</a></li>
+                        <li><a href="#">Almacenamiento</a></li>
+                        <li><a href="#">Embalaje Profesional</a></li>
+                    </ul>
+                </div>
+                <!-- Columna 3: Enlaces para proveedores -->
+                <div class="footer-column">
+                    <h3>Para Proveedores</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Unirse a la Plataforma</a></li>
+                        <li><a href="#">Certificación</a></li>
+                        <li><a href="#">Recursos</a></li>
+                        <li><a href="#">Centro de Ayuda</a></li>
+                    </ul>
+                </div>
+                <!-- Columna 4: Información de contacto -->
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> Lima Metropolitana, Perú</li>
+                        <li><i class="fas fa-phone"></i> +51 947 263 259</li>
+                        <li><i class="fas fa-envelope"></i> info@conectamudanzas.com</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 Conecta Mudanzas. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- QR Download Modal: Ventana emergente que muestra el código QR para descargar la aplicación móvil -->
+    <div class="modal" id="qrModal">
+        <div class="modal-content qr-content">
+            <span class="close-modal" id="closeQrModal">&times;</span>
+            <div class="qr-download-container">
+                <!-- App Logo & Rating -->
+                <div class="qr-app-info">
+                    <div class="qr-app-logo">
+                        <i class="fas fa-truck-moving"></i>
+                        <div class="qr-app-name">
+                            <span>App</span>
+                            <strong>CONECTA MUDANZAS</strong>
+                        </div>
+                    </div>
+                    <div class="app-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <!-- QR Section -->
+                <h2 class="qr-title">Apunta la cámara de tu teléfono al código QR para ir a la descarga</h2>
+                <div class="qr-code">
+                    <img src="QR.jpg" alt="QR Code para descargar app">
+                </div>
+                <p class="qr-description">Escanea el código QR con la cámara de tu teléfono para descargar la app de Conecta Mudanzas</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script principal para la funcionalidad de la página (interacciones, modales, etc.) -->
+    <script src="js/main.js">
+        const loginBtn = document.getElementById('loginBtn');
+        const registerBtn = document.getElementById('registerBtn');
+        const closeModal = document.querySelector('.close-modal');
+        const modalTabs = document.querySelectorAll('.modal-tab');
+        const modalForms = document.querySelectorAll('.modal-form');
+        const ctaClientBtn = document.getElementById('ctaClientBtn');
+        const ctaProviderBtn = document.getElementById('ctaProviderBtn');
+        const heroClientBtn = document.getElementById('heroClientBtn');
+        const heroProviderBtn = document.getElementById('heroProviderBtn');
+
+        // Open modal
+        loginBtn.addEventListener('click', () => {
+            authModal.style.display = 'flex';
+            switchTab('login');
+        });
+
+        registerBtn.addEventListener('click', () => {
+            authModal.style.display = 'flex';
+            switchTab('register');
+        });
+
+        ctaClientBtn.addEventListener('click', () => {
+            authModal.style.display = 'flex';
+            switchTab('register');
+            document.getElementById('userType').value = 'client';
+        });
+
+        ctaProviderBtn.addEventListener('click', () => {
+            authModal.style.display = 'flex';
+            switchTab('register');
+            document.getElementById('userType').value = 'provider';
+        });
+
+        heroClientBtn.addEventListener('click', () => {
+            authModal.style.display = 'flex';
+            switchTab('register');
+            document.getElementById('userType').value = 'client';
+        });
+
+        heroProviderBtn.addEventListener('click', () => {
+            authModal.style.display = 'flex';
+            switchTab('register');
+            document.getElementById('userType').value = 'provider';
+        });
+
+        // Close modal
+        closeModal.addEventListener('click', () => {
+            authModal.style.display = 'none';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target === authModal) {
+                authModal.style.display = 'none';
+            }
+        });
+
+        // Switch between login and register tabs
+        function switchTab(tabName) {
+            modalTabs.forEach(tab => {
+                if (tab.dataset.tab === tabName) {
+                    tab.classList.add('active');
+                } else {
+                    tab.classList.remove('active');
+                }
+            });
+
+            modalForms.forEach(form => {
+                if (form.id === `${tabName}Form`) {
+                    form.classList.add('active');
+                } else {
+                    form.classList.remove('active');
+                }
+            });
+        }
+
+        modalTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                switchTab(tab.dataset.tab);
+            });
+        });
+
+        // Form submission
+        document.getElementById('loginForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Inicio de sesión exitoso (simulado)');
+            authModal.style.display = 'none';
+        });
+
+        document.getElementById('registerForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const userType = document.getElementById('userType').value;
+            if (userType === 'client') {
+                alert('Registro de cliente exitoso (simulado)');
+            } else if (userType === 'provider') {
+                alert('Registro de proveedor exitoso (simulado)');
+            }
+            authModal.style.display = 'none';
+        });
+
+        // Calculate button
+        document.querySelector('.calculate-btn').addEventListener('click', () => {
+            const origin = document.getElementById('origin').value;
+            const destination = document.getElementById('destination').value;
+            const volume = document.getElementById('volume').value;
+            
+            if (!origin || !destination || !volume) {
+                alert('Por favor, completa todos los campos para calcular el precio');
+                return;
+            }
+            
+            // Simulate price calculation
+            const prices = {
+                'small': 'S/ 200 - S/ 400',
+                'medium': 'S/ 450 - S/ 800',
+                'large': 'S/ 900 - S/ 1500'
+            };
+            
+            alert(`Precio estimado para tu mudanza: ${prices[volume]}\n\nNota: Los precios finales pueden variar según servicios adicionales y destinos específicos.`);
+        });
+
+        // FAQ functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentNode;
+                item.classList.toggle('active');
+            });
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

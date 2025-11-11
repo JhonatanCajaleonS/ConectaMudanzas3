@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Términos y Condiciones - Conecta Mudanzas</title>
+    <!-- Enlace a la librería de iconos Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> 
+    <!-- Estilos CSS integrados en el HTML para esta página legal -->
+    <style>
+        /* Reset básico y definición de la fuente principal */
+        * { 
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            /* Variables CSS para una paleta de colores y estilos consistentes */
+            --primary: #2c3e50;
+            --secondary: #e67e22;
+            --accent: #3498db;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+            --text: #333;
+            --border: #ddd;
+            --background: #f8f9fa;
+        }
+
+        /* Estilos base para el cuerpo del documento */
+        body {
+            background-color: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Contenedor principal para centrar y limitar el ancho del contenido */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 0 20px;
+        }
+
+        /* Estilos de la cabecera */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-icon {
+            color: var(--secondary);
+            font-size: 1.8rem;
+        }
+
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .logo-text span {
+            color: var(--secondary);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        /* Estilos para el contenido principal de la página de términos */
+        .legal-content {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            padding: 50px;
+        }
+
+        .legal-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid var(--border);
+        }
+
+        .legal-header h1 {
+            color: var(--primary);
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .legal-header p {
+            color: #777;
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .effective-date {
+            background-color: rgba(52, 152, 219, 0.1);
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+            font-weight: 600;
+            text-align: center;
+            border-left: 4px solid var(--accent);
+        }
+
+        .legal-section {
+            margin-bottom: 50px;
+        }
+
+        .legal-section h2 {
+            color: var(--primary);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border);
+            font-weight: 600;
+        }
+
+        .legal-section h3 {
+            color: var(--secondary);
+            font-size: 1.4rem;
+            margin: 30px 0 15px;
+            font-weight: 600;
+        }
+
+        .legal-section h4 {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin: 25px 0 12px;
+            font-weight: 600;
+        }
+
+        .legal-section p {
+            margin-bottom: 18px;
+            color: #555;
+            text-align: justify;
+        }
+
+        .legal-section ul, .legal-section ol {
+            margin: 20px 0 20px 40px;
+        }
+
+        .legal-section li {
+            margin-bottom: 12px;
+            color: #555;
+            text-align: justify;
+        }
+
+        .definition-box {
+            background-color: rgba(230, 126, 34, 0.05);
+            border: 1px solid rgba(230, 126, 34, 0.2);
+            padding: 25px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+
+        .definition-box h4 {
+            color: var(--secondary);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .compliance-notice {
+            background-color: rgba(46, 204, 113, 0.1);
+            border: 1px solid rgba(46, 204, 113, 0.3);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+
+        .compliance-notice h4 {
+            color: #27ae60;
+            margin-bottom: 10px;
+        }
+
+        .payment-system {
+            background-color: rgba(0, 112, 186, 0.05);
+            border: 1px solid rgba(0, 112, 186, 0.2);
+            padding: 25px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+
+        .payment-system h4 {
+            color: #0070ba;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .warning-box {
+            background-color: rgba(231, 76, 60, 0.05);
+            border: 1px solid rgba(231, 76, 60, 0.2);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+
+        .warning-box h4 {
+            color: #e74c3c;
+            margin-bottom: 10px;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.95rem;
+        }
+
+        .data-table th {
+            background-color: var(--primary);
+            color: white;
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .data-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+
+        .data-table tr:nth-child(even) {
+            background-color: rgba(0, 0, 0, 0.02);
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 25px;
+            background-color: var(--secondary);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            font-size: 1rem;
+        }
+
+        .back-button:hover {
+            background-color: #d35400;
+        }
+
+        .contact-section {
+            background-color: rgba(52, 152, 219, 0.05);
+            padding: 30px;
+            border-radius: 8px;
+            margin: 40px 0;
+        }
+
+        .contact-section h3 {
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        .footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 2px solid var(--border);
+            text-align: center;
+            color: #777;
+        }
+
+        .peru-law {
+            display: inline-block;
+            background-color: #D91023;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin: 10px 0;
+        }
+
+        .signature-section {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+
+        .signature-box {
+            display: inline-block;
+            margin: 30px auto;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .signature-line {
+            border-bottom: 1px solid #333;
+            margin: 40px 0 5px 0;
+            width: 300px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            background-color: #1a3350;
+            color: white;
+            padding: 40px 0 20px;
+            margin-top: 50px;
+            padding: 18px 0 8px;
+            margin-top: 40px;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+            gap: 20px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 25px;
+            gap: 20px;
+            list-style: none;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .footer-links a {
+            color: var(--light);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+        }
+
+        .copyright {
+            font-size: 0.85rem;
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #bbb;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+            width: 100%;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .legal-content {
+                padding: 30px;
+            }
+            
+            .legal-header h1 {
+                font-size: 2rem;
+            }
+            
+            .footer-links {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            
+            .data-table {
+                display: block;
+                overflow-x: auto;
+            }
+            
+            .nav-links {
+                gap: 15px;
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .legal-content {
+                padding: 20px;
+            }
+            
+            .legal-header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .legal-section h2 {
+                font-size: 1.5rem;
+            }
+            
+            .legal-section h3 {
+                font-size: 1.2rem;
+            }
+        }
+
+        /* Table of Contents */
+        .toc {
+            background-color: rgba(52, 152, 219, 0.05);
+            padding: 25px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+
+        .toc h3 {
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .toc ul {
+            list-style-type: none;
+            margin-left: 0;
+        }
+
+        .toc li {
+            margin-bottom: 8px;
+        }
+
+        .toc a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .toc a:hover {
+            color: var(--secondary);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header: Cabecera simple con el logo -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index_3.html" class="logo" style="text-decoration: none; color: inherit;">
+                    <i class="fas fa-truck-moving logo-icon"></i>
+                    <div class="logo-text">Conecta <span>Mudanzas</span></div>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Legal Content: Contenedor principal para el texto de los términos y condiciones -->
+    <div class="container">
+        <div class="legal-content">
+            <div class="legal-header">
+                <h1>Términos y Condiciones Generales</h1>
+                <p>CONECTA MUDANZAS S.A.C. - Plataforma de Intermediación de Servicios de Mudanza</p>
+                <div class="peru-law">Cumple con la Ley N° 31199 - Ley de Promoción de la Economía Digital</div>
+            </div>
+
+            <div class="effective-date">
+                <p><strong>Fecha de elaboración:</strong> Enero 2025 | <strong>Última actualización:</strong> 09 de Noviembre de 2025</p>
+            </div>
+
+            <!-- Tabla de Contenidos para una navegación rápida dentro del documento -->
+            <div class="toc">
+                <h3>Tabla de Contenidos</h3>
+                <ul>
+                    <li><a href="#aceptacion">1. Aceptación de los Términos</a></li>
+                    <li><a href="#definiciones">2. Definiciones</a></li>
+                    <li><a href="#naturaleza">3. Naturaleza Jurídica de la Plataforma</a></li>
+                    <li><a href="#registro">4. Registro y Verificación</a></li>
+                    <li><a href="#pagos">5. Sistema de Pagos Seguro</a></li>
+                    <li><a href="#obligaciones">6. Obligaciones de las Partes</a></li>
+                    <li><a href="#cancelaciones">7. Cancelaciones y Reembolsos</a></li>
+                    <li><a href="#consumidor">8. Protección al Consumidor</a></li>
+                    <li><a href="#calificaciones">9. Sistema de Calificaciones</a></li>
+                    <li><a href="#propiedad">10. Propiedad Intelectual</a></li>
+                    <li><a href="#datos">11. Protección de Datos Personales</a></li>
+                    <li><a href="#modificaciones">12. Modificaciones</a></li>
+                    <li><a href="#terminacion">13. Terminación</a></li>
+                    <li><a href="#jurisdiccion">14. Legislación Aplicable</a></li>
+                    <li><a href="#disposiciones">15. Disposiciones Finales</a></li>
+                </ul>
+            </div>
+
+            <!-- Sección 1: Aceptación de los Términos -->
+            <div class="legal-section" id="aceptacion">
+                <h2>1. Aceptación de los Términos</h2>
+                <p>Al registrarse y utilizar los servicios de CONECTA MUDANZAS S.A.C. ("la Plataforma"), usted ("el Usuario") acepta expresamente y se obliga a cumplir con los presentes Términos y Condiciones Generales, así como con nuestra Política de Privacidad y demás políticas incorporadas por referencia.</p>
+                
+                <div class="warning-box">
+                    <h4>Advertencia Importante</h4>
+                    <p>CONECTA MUDANZAS S.A.C. actúa ÚNICAMENTE como intermediario entre ofertantes (Proveedores de Servicios de Mudanza) y demandantes (Clientes). NO somos prestadores directos del servicio de mudanza.</p>
+                </div>
+            </div>
+
+            <!-- Sección 2: Definiciones de términos clave -->
+            <div class="legal-section" id="definiciones">
+                <h2>2. Definiciones</h2>
+                
+                <div class="definition-box">
+                    <h4>Términos Clave</h4>
+                    <ul>
+                        <li><strong>Plataforma:</strong> Sitio web y aplicación móvil de CONECTA MUDANZAS S.A.C.</li>
+                        <li><strong>Usuario:</strong> Persona natural o jurídica registrada en la Plataforma.</li>
+                        <li><strong>Cliente:</strong> Usuario que solicita y contrata servicios de mudanza.</li>
+                        <li><strong>Proveedor:</strong> Usuario que ofrece servicios de mudanza a través de la Plataforma.</li>
+                        <li><strong>Servicio:</strong> Servicio de mudanza contratado a través de la Plataforma.</li>
+                        <li><strong>Contrato Escrow:</strong> Mecanismo de pago seguro mediante PayPal que retiene los fondos hasta la finalización satisfactoria del servicio.</li>
+                        <li><strong>Tarifa de Servicio:</strong> Comisión que retiene la Plataforma por la intermediación.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Sección 3: Naturaleza Jurídica de la Plataforma -->
+            <div class="legal-section" id="naturaleza">
+                <h2>3. Naturaleza Jurídica de la Plataforma</h2>
+                
+                <p>CONECTA MUDANZAS S.A.C. es una plataforma digital de intermediación que conecta Proveedores de servicios de mudanza con Clientes que requieren dichos servicios, conforme a lo establecido en la Ley N° 31199, Ley de Promoción de la Economía Digital y su Reglamento.</p>
+                
+                <div class="compliance-notice">
+                    <h4>Limitación de Responsabilidad</h4>
+                    <p>La Plataforma actúa como mero intermediario. El contrato de prestación de servicios se celebra directamente entre el Cliente y el Proveedor. CONECTA MUDANZAS S.A.C. no asume responsabilidad por la ejecución del servicio, daños a las pertenencias, retrasos, o cualquier incumplimiento del Proveedor, salvo en los casos expresamente previstos en la ley.</p>
+                </div>
+            </div>
+
+            <!-- Sección 4: Requisitos de Registro para Clientes y Proveedores -->
+            <div class="legal-section" id="registro">
+                <h2>4. Registro y Verificación</h2>
+                
+                <h3>4.1 Requisitos para Clientes</h3>
+                <ul>
+                    <li>Ser mayor de 18 años</li>
+                    <li>Proporcionar información veraz y actualizada</li>
+                    <li>Validar dirección de correo electrónico y número de teléfono</li>
+                    <li>Aceptar los presentes Términos y Condiciones</li>
+                </ul>
+                
+                <h3>4.2 Requisitos para Proveedores</h3>
+                <ul>
+                    <li>Contar con RUC vigente</li>
+                    <li>Presentar licencia de conducir vigente (para conductores)</li>
+                    <li>Acreditar SOAT y revisión técnica vehicular vigentes</li>
+                    <li>Contar con póliza de seguro para carga (recomendado)</li>
+                    <li>Verificación de antecedentes penales y policiales</li>
+                </ul>
+            </div>
+
+            <!-- Sección 5: Sistema de Pagos y Contrato Escrow -->
+            <div class="legal-section" id="pagos">
+                <h2>5. Sistema de Pagos Seguro - Contrato Escrow PayPal</h2>
+                
+                <div class="payment-system">
+                    <h4>Mecanismo de Pago con Garantía</h4>
+                    <p>Implementamos el sistema "Hold & Release Policy" de PayPal para garantizar la seguridad de las transacciones:</p>
+                    
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th width="25%">Etapa</th>
+                                <th width="75%">Proceso</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>1. Reserva</strong></td>
+                                <td>El Cliente realiza el pago total que es retenido por PayPal (Escrow)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>2. Ejecución</strong></td>
+                                <td>El Proveedor realiza el servicio de mudanza</td>
+                            </tr>
+                            <tr>
+                                <td><strong>3. Confirmación</strong></td>
+                                <td>El Cliente confirma la finalización satisfactoria del servicio</td>
+                            </tr>
+                            <tr>
+                                <td><strong>4. Liberación</strong></td>
+                                <td>Pasadas 72 horas sin reclamo, PayPal libera automáticamente el pago al Proveedor (menos la Tarifa de Servicio)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>5. Reclamo</strong></td>
+                                <td>En caso de disputa, se inicia proceso de mediación antes de liberar fondos</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    
+                    <p><strong>Tarifa de Servicio:</strong> CONECTA MUDANZAS S.A.C. retiene una comisión del 15% sobre el monto total del servicio por concepto de intermediación, mantenimiento de la plataforma y servicios de soporte.</p>
+                </div>
+            </div>
+
+            <!-- Sección 6: Obligaciones de las partes (Cliente, Proveedor, Plataforma) -->
+            <div class="legal-section" id="obligaciones">
+                <h2>6. Obligaciones de las Partes</h2>
+                
+                <h3>6.1 Obligaciones del Cliente</h3>
+                <ul>
+                    <li>Proporcionar información veraz sobre el volumen y características de la mudanza</li>
+                    <li>Estar presente en el momento acordado para la ejecución del servicio</li>
+                    <li>Verificar el estado de las pertenencias antes y después del servicio</li>
+                    <li>Realizar el pago a través del sistema Escrow de PayPal</li>
+                    <li>Calificar el servicio dentro de las 72 horas posteriores a su finalización</li>
+                </ul>
+                
+                <h3>6.2 Obligaciones del Proveedor</h3>
+                <ul>
+                    <li>Cumplir con los estándares de calidad y seguridad establecidos</li>
+                    <li>Contar con el equipo y personal adecuado para el servicio</li>
+                    <li>Mantener en óptimo estado sus vehículos y equipos</li>
+                    <li>Respetar los horarios y condiciones acordadas</li>
+                    <li>Contar con los seguros y permisos requeridos</li>
+                </ul>
+                
+                <h3>6.3 Obligaciones de la Plataforma</h3>
+                <ul>
+                    <li>Proveer un entorno seguro para las transacciones</li>
+                    <li>Verificar la identidad de los Proveedores registrados</li>
+                    <li>Mediar en caso de disputas entre Clientes y Proveedores</li>
+                    <li>Mantener la confidencialidad de los datos personales</li>
+                    <li>Procesar los pagos a través del sistema Escrow</li>
+                </ul>
+            </div>
+
+            <!-- Sección 7: Política de Cancelaciones y Reembolsos -->
+            <div class="legal-section" id="cancelaciones">
+                <h2>7. Cancelaciones y Reembolsos</h2>
+                
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th width="30%">Situación</th>
+                            <th width="35%">Plazo</th>
+                            <th width="35%">Política</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Cancelación por Cliente</strong></td>
+                            <td>Hasta 24 horas antes</td>
+                            <td>Reembolso del 100%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cancelación por Cliente</strong></td>
+                            <td>Menos de 24 horas</td>
+                            <td>Reembolso del 50%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cancelación por Proveedor</strong></td>
+                            <td>Cualquier momento</td>
+                            <td>Reembolso del 100% al Cliente</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Servicio No Ejecutado</strong></td>
+                            <td>Sin fecha de reprogramación</td>
+                            <td>Reembolso del 100%</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <div class="compliance-notice">
+                    <p><strong>Nota:</strong> Los reembolsos se procesan a través del mismo método de pago utilizado originalmente y pueden demorar hasta 10 días hábiles en reflejarse, de acuerdo con las políticas de PayPal y la normativa peruana aplicable.</p>
+                </div>
+            </div>
+
+            <!-- Sección 8: Derechos de Protección al Consumidor -->
+            <div class="legal-section" id="consumidor">
+                <h2>8. Protección al Consumidor</h2>
+                
+                <p>En cumplimiento del Decreto Legislativo N° 1044, Ley de Represión de la Competencia Desleal, y la Ley N° 29571, Código de Protección y Defensa del Consumidor, establecemos:</p>
+                
+                <ul>
+                    <li>Derecho a recibir información veraz y completa sobre el servicio</li>
+                    <li>Derecho a la seguridad en el consumo del servicio</li>
+                    <li>Derecho a elegir libremente entre diferentes Proveedores</li>
+                    <li>Derecho a presentar reclamos y quejas a través de los canales oficiales</li>
+                    <li>Derecho a la protección contra cláusulas abusivas</li>
+                </ul>
+                
+                <p>Los reclamos pueden presentarse a través de la Plataforma o directamente ante INDECOPI, de conformidad con la normativa vigente.</p>
+            </div>
+
+            <!-- Sección 9: Sistema de Calificaciones y Reputación -->
+            <div class="legal-section" id="calificaciones">
+                <h2>9. Sistema de Calificaciones y Reputación</h2>
+                
+                <p>La Plataforma implementa un sistema de calificaciones para garantizar la calidad de los servicios:</p>
+                
+                <ul>
+                    <li>Escala de 1 a 5 estrellas en diferentes categorías</li>
+                    <li>Comentarios públicos sobre la experiencia del servicio</li>
+                    <li>Promedio de calificaciones visible para todos los usuarios</li>
+                    <li>Mecanismo de verificación para comentarios inapropiados</li>
+                </ul>
+                
+                <div class="warning-box">
+                    <h4>Política de Tolerancia Cero</h4>
+                    <p>Cualquier intento de manipulación del sistema de calificaciones, incluyendo calificaciones falsas o extorsión, resultará en la suspensión inmediata y permanente de la cuenta.</p>
+                </div>
+            </div>
+
+            <!-- Sección 10: Propiedad Intelectual -->
+            <div class="legal-section" id="propiedad">
+                <h2>10. Propiedad Intelectual</h2>
+                
+                <p>Todos los derechos de propiedad intelectual sobre la Plataforma, incluyendo software, diseños, logotipos, contenidos y base de datos, son propiedad exclusiva de CONECTA MUDANZAS S.A.C. y se encuentran protegidos por la Decisión 486 de la Comisión de la Comunidad Andina y la Ley peruana de Derecho de Autor.</p>
+                
+                <p>Queda expresamente prohibida la reproducción, distribución, modificación o uso no autorizado de cualquier elemento de la Plataforma sin autorización previa por escrito.</p>
+            </div>
+
+            <!-- Sección 11: Protección de Datos Personales -->
+            <div class="legal-section" id="datos">
+                <h2>11. Protección de Datos Personales</h2>
+                
+                <p>El tratamiento de datos personales se realiza de conformidad con la Ley N° 29733, Ley de Protección de Datos Personales, y su Reglamento. Para mayor información, consulte nuestra <a href="politica-privacidad.html">Política de Privacidad</a>.</p>
+            </div>
+
+            <!-- Sección 12: Modificaciones de los Términos -->
+            <div class="legal-section" id="modificaciones">
+                <h2>12. Modificaciones de los Términos</h2>
+                
+                <p>CONECTA MUDANZAS S.A.C. se reserva el derecho de modificar estos Términos y Condiciones en cualquier momento. Las modificaciones serán notificadas a los Usuarios con al menos 15 días de anticipación a través de la Plataforma y/o correo electrónico.</p>
+                
+                <p>El uso continuado de la Plataforma después de dichas modificaciones constituye la aceptación de los nuevos Términos y Condiciones.</p>
+            </div>
+
+            <!-- Sección 13: Condiciones para la Terminación de la cuenta -->
+            <div class="legal-section" id="terminacion">
+                <h2>13. Terminación</h2>
+                
+                <p>CONECTA MUDANZAS S.A.C. podrá suspender o terminar el acceso a la Plataforma en caso de:</p>
+                
+                <ul>
+                    <li>Incumplimiento grave de estos Términos y Condiciones</li>
+                    <li>Actividades fraudulentas o ilegales</li>
+                    <li>Comportamiento que ponga en riesgo la seguridad de otros usuarios</li>
+                    <li>Intento de manipulación del sistema de pagos o calificaciones</li>
+                </ul>
+            </div>
+
+            <!-- Sección 14: Legislación Aplicable y Jurisdicción -->
+            <div class="legal-section" id="jurisdiccion">
+                <h2>14. Legislación Aplicable y Jurisdicción</h2>
+                
+                <p>Estos Términos y Condiciones se rigen por la legislación peruana. Para cualquier controversia derivada de la interpretación o ejecución de los presentes términos, las partes se someten a los tribunales y juzgados de Lima, Perú, renunciando expresamente a cualquier otro fuero que pudiera corresponderles.</p>
+                
+                <p>En caso de controversias de menor cuantía, las partes se obligan a acudir primero a los mecanismos de mediación establecidos por la Plataforma antes de iniciar acciones judiciales.</p>
+            </div>
+
+            <!-- Sección 15: Disposiciones Finales -->
+            <div class="legal-section" id="disposiciones">
+                <h2>15. Disposiciones Finales</h2>
+                
+                <p>Si cualquier disposición de estos Términos y Condiciones fuera declarada nula o inaplicable, las disposiciones restantes mantendrán su validez y efecto.</p>
+                
+                <p>El hecho de que CONECTA MUDANZAS S.A.C. no exija el cumplimiento de alguna disposición de estos Términos y Condiciones no constituirá una renuncia a dicho derecho en el futuro.</p>
+            </div>
+
+            <div class="footer">
+                <p>Documento elaborado de conformidad con la Ley N° 31199, Ley de Promoción de la Economía Digital, Decreto Legislativo N° 1044, Ley de Represión de la Competencia Desleal, y Ley N° 29571, Código de Protección y Defensa del Consumidor.</p>
+                <p>Documento válido a partir del 09 de Noviembre de 2025</p>
+            </div>
+
+            <a href="#" onclick="window.close(); return false;" class="back-button">Cerrar y Volver al Registro</a>
+        </div>
+    </div>
+
+    <!-- Footer: Pie de página con logo, enlaces y copyright -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <!-- Logo en el footer -->
+                <div class="footer-logo">
+                    <i class="fas fa-truck-moving"></i>
+                    <span>Conecta Mudanzas</span>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="registro.html">Registrarse</a></li>
+                    <li><a href="login.html">Iniciar Sesión</a></li>
+                    <li><a href="politica-privacidad.html">Política de Privacidad</a></li>
+                    <li><a href="terminos-condiciones.html">Términos y Condiciones</a></li>
+                    <li><a href="#">Nuestro Proceso</a></li>
+                    <li><a href="#">Servicios</a></li>
+                    <li><a href="#">Testimonios</a></li>
+                    <li><a href="#">Preguntas Frecuentes</a></li>
+                    <li><a href="Terminos.html">Términos y Condiciones</a></li>
+                    <li><a href="Politicas.html">Política de Privacidad</a></li>
+                </ul>
+                <!-- Información de copyright -->
+                <div class="copyright">
+                    &copy; 2025 CONECTA MUDANZAS S.A.C. Todos los derechos reservados.
+                    &copy; 2025 Conecta Mudanzas. Todos los derechos reservados.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para funcionalidades de la página, como el scroll suave y el botón de "volver arriba" -->
+    <script>
+        // Smooth scroll para la tabla de contenidos
+        document.querySelectorAll('.toc a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Botón para volver al inicio
+        const backToTop = document.createElement('button');
+        backToTop.innerHTML = '↑';
+        backToTop.style.position = 'fixed';
+        backToTop.style.bottom = '20px';
+        backToTop.style.right = '20px';
+        backToTop.style.backgroundColor = 'var(--secondary)';
+        backToTop.style.color = 'white';
+        backToTop.style.border = 'none';
+        backToTop.style.borderRadius = '50%';
+        backToTop.style.width = '50px';
+        backToTop.style.height = '50px';
+        backToTop.style.fontSize = '20px';
+        backToTop.style.cursor = 'pointer';
+        backToTop.style.boxShadow = '0 2px 10px rgba(0,0,0,0.2)';
+        backToTop.style.display = 'none';
+        backToTop.style.zIndex = '1000';
+        
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        document.body.appendChild(backToTop);
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTop.style.display = 'block';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - Conecta Mudanzas</title>
+    <!-- Enlace a la librería de iconos Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> 
+    <!-- Estilos CSS integrados en el HTML para esta página legal -->
+    <style>
+        /* Reset básico y definición de la fuente principal */
+        * { 
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            /* Variables CSS para una paleta de colores y estilos consistentes */
+            --primary: #2c3e50;
+            --secondary: #e67e22;
+            --accent: #3498db;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+            --text: #333;
+            --border: #ddd;
+            --background: #f8f9fa;
+        }
+
+        /* Estilos base para el cuerpo del documento */
+        body {
+            background-color: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Contenedor principal para centrar y limitar el ancho del contenido */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 0 20px;
+        }
+
+        /* Estilos de la cabecera */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-icon {
+            color: var(--secondary);
+            font-size: 1.8rem;
+        }
+
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .logo-text span {
+            color: var(--secondary);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        /* Estilos para el contenido principal de la página de políticas */
+        .legal-content {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            padding: 50px;
+        }
+
+        .legal-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid var(--border);
+        }
+
+        .legal-header h1 {
+            color: var(--primary);
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .legal-header p {
+            color: #777;
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .effective-date {
+            background-color: rgba(52, 152, 219, 0.1);
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+            font-weight: 600;
+            text-align: center;
+            border-left: 4px solid var(--accent);
+        }
+
+        .legal-section {
+            margin-bottom: 50px;
+        }
+
+        .legal-section h2 {
+            color: var(--primary);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border);
+            font-weight: 600;
+        }
+
+        .legal-section h3 {
+            color: var(--secondary);
+            font-size: 1.4rem;
+            margin: 30px 0 15px;
+            font-weight: 600;
+        }
+
+        .legal-section h4 {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin: 25px 0 12px;
+            font-weight: 600;
+        }
+
+        .legal-section p {
+            margin-bottom: 18px;
+            color: #555;
+            text-align: justify;
+        }
+
+        .legal-section ul, .legal-section ol {
+            margin: 20px 0 20px 40px;
+        }
+
+        .legal-section li {
+            margin-bottom: 12px;
+            color: #555;
+            text-align: justify;
+        }
+
+        .definition-box {
+            background-color: rgba(230, 126, 34, 0.05);
+            border: 1px solid rgba(230, 126, 34, 0.2);
+            padding: 25px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+
+        .definition-box h4 {
+            color: var(--secondary);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .compliance-notice {
+            background-color: rgba(46, 204, 113, 0.1);
+            border: 1px solid rgba(46, 204, 113, 0.3);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+
+        .compliance-notice h4 {
+            color: #27ae60;
+            margin-bottom: 10px;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+        }
+
+        .data-table th {
+            background-color: var(--primary);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        .data-table td {
+            padding: 15px;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+
+        .data-table tr:nth-child(even) {
+            background-color: rgba(0, 0, 0, 0.02);
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 12px 25px;
+            background-color: var(--secondary);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            font-size: 1rem;
+        }
+
+        .back-button:hover {
+            background-color: #d35400;
+        }
+
+        .contact-section {
+            background-color: rgba(52, 152, 219, 0.05);
+            padding: 30px;
+            border-radius: 8px;
+            margin: 40px 0;
+        }
+
+        .contact-section h3 {
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        .footer {
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 2px solid var(--border);
+            text-align: center;
+            color: #777;
+        }
+
+        .peru-law-badge {
+            display: inline-block;
+            background-color: #D91023;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin: 10px 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a3350;
+            color: white;
+            padding: 18px 0 8px;
+            margin-top: 40px;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .footer-links a {
+            color: var(--light);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+        }
+
+        .copyright {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #bbb;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .legal-content {
+                padding: 30px;
+            }
+            
+            .legal-header h1 {
+                font-size: 2rem;
+            }
+            
+            .footer-links {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            
+            .data-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header: Cabecera simple con el logo -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index_3.html" class="logo" style="text-decoration: none; color: inherit;">
+                    <i class="fas fa-truck-moving logo-icon"></i>
+                    <div class="logo-text">Conecta <span>Mudanzas</span></div>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Legal Content: Contenedor principal para el texto de la política de privacidad -->
+    <div class="container">
+        <div class="legal-content">
+            <div class="legal-header">
+                <h1>Política de Privacidad de Conecta Mudanzas</h1>
+                <p>CONECTA MUDANZAS S.A.C. ("Conecta Mudanzas", "nosotros", "nuestro") se compromete a proteger y respetar su privacidad de acuerdo con la legislación peruana vigente.</p>
+                <div class="peru-law-badge">Cumple con la Ley N° 29733 - Ley de Protección de Datos Personales</div>
+            </div>
+
+            <div class="effective-date">
+                <p><strong>Fecha de elaboración:</strong> Enero 2025 | <strong>Última actualización:</strong> 09 de Noviembre de 2025</p>
+            </div>
+
+            <!-- Sección 1: Declaración de Privacidad -->
+            <div class="legal-section">
+                <h2>1. Declaración de Privacidad</h2>
+                <p>CONECTA MUDANZAS S.A.C., con RUC 20605478931, con domicilio legal en Av. Javier Prado Este 1235, San Isidro, Lima, Perú, en su condición de Responsable del Banco de Datos Personales, le informa sobre su Política de Privacidad respecto del tratamiento y protección de los datos de carácter personal de los usuarios que puedan ser recabados durante la navegación a través de la plataforma digital https://www.conectamudanzas.pe y durante la prestación de nuestros servicios de intermediación para mudanzas.</p>
+                
+                <p>Conecta Mudanzas opera una plataforma digital que conecta ofertantes (proveedores de servicios de mudanza) y demandantes (clientes que requieren servicios de mudanza), facilitando la contratación de estos servicios. El presente documento constituye la Política de Privacidad de Conecta Mudanzas, que forma parte integral de nuestros Términos y Condiciones Generales.</p>
+            </div>
+
+            <!-- Sección 2: Base Legal y principios rectores -->
+            <div class="legal-section">
+                <h2>2. Base Legal</h2>
+                
+                <div class="definition-box">
+                    <h4>Marco Normativo Peruano</h4>
+                    <p>Esta Política de Privacidad se rige por la Ley N° 29733, Ley de Protección de Datos Personales y su Reglamento aprobado por Decreto Supremo N° 003-2013-JUS, así como por las disposiciones complementarias de la Autoridad Nacional de Protección de Datos Personales.</p>
+                </div>
+                
+                <p>Los principios que rigen nuestro tratamiento de datos personales son los establecidos en el artículo 5° de la Ley N° 29733:</p>
+                
+                <ul>
+                    <li><strong>Principio de legalidad:</strong> No recabamos datos personales por medios fraudulentos, desleales o ilícitos.</li>
+                    <li><strong>Principio de consentimiento:</strong> Para el tratamiento de datos personales, recabamos el consentimiento previo, informado, expreso e inequívoco del titular.</li>
+                    <li><strong>Principio de finalidad:</strong> Los datos personales son recogidos para una finalidad determinada, explícita y lícita.</li>
+                    <li><strong>Principio de proporcionalidad:</strong> El tratamiento de datos personales se ciñe a las finalidades descritas en la presente política.</li>
+                    <li><strong>Principio de calidad:</strong> Los datos personales deben ser veraces, exactos y actualizados.</li>
+                    <li><strong>Principio de seguridad:</strong> Los datos personales son almacenados adoptando las medidas técnicas necesarias para garantizar su seguridad.</li>
+                    <li><strong>Principio de disposición recursal:</strong> Garantizamos al titular el ejercicio de sus derechos ARCO (Acceso, Rectificación, Cancelación y Oposición).</li>
+                    <li><strong>Principio de nivel de protección adecuado:</strong> Para transferencias internacionales, garantizamos un nivel adecuado de protección.</li>
+                </ul>
+            </div>
+
+            <!-- Sección 3: Tipos de datos personales que se recaban -->
+            <div class="legal-section">
+                <h2>3. Datos Personales que Recabamos</h2>
+                
+                <p>Conecta Mudanzas trata las siguientes categorías de datos personales de acuerdo con las finalidades descritas:</p>
+                
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Categoría de Datos</th>
+                            <th>Ejemplos</th>
+                            <th>Finalidad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Datos de Usuario Cliente</strong></td>
+                            <td>Nombres, apellidos, DNI, dirección, teléfono, correo electrónico</td>
+                            <td>Gestión de cuenta, contratación de servicios, facturación</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Datos de Proveedor de Servicios</strong></td>
+                            <td>RUC, razón social, datos del representante legal, licencias de conducir, SOAT</td>
+                            <td>Verificación de identidad, habilitación como proveedor, gestión de pagos</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Datos de Localización</strong></td>
+                            <td>Ubicación GPS en tiempo real, direcciones de recogida y entrega</td>
+                            <td>Coordinación de servicios, seguimiento de mudanzas, optimización de rutas</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Datos de Transacciones</strong></td>
+                            <td>Historial de servicios, métodos de pago, montos, calificaciones</td>
+                            <td>Gestión comercial, mejora de servicios, análisis estadístico</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Datos de Comunicaciones</strong></td>
+                            <td>Registro de llamadas, mensajes en la plataforma, correos electrónicos</td>
+                            <td>Atención al cliente, resolución de disputas, mejora de servicios</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Sección 4: Finalidades del tratamiento de datos (principales y secundarias) -->
+            <div class="legal-section">
+                <h2>4. Finalidades del Tratamiento</h2>
+                
+                <h3>4.1 Finalidades Principales</h3>
+                <ul>
+                    <li>Gestionar su registro como usuario de nuestra plataforma</li>
+                    <li>Facilitar la conexión entre clientes y proveedores de servicios de mudanza</li>
+                    <li>Procesar pagos y emitir comprobantes de pago según la normativa peruana</li>
+                    <li>Brindar soporte y atención al cliente</li>
+                    <li>Cumplir con obligaciones legales y regulatorias ante SUNAT, OSIPTEL y otras entidades</li>
+                </ul>
+                
+                <h3>4.2 Finalidades Secundarias</h3>
+                <ul>
+                    <li>Envío de información comercial y promocional (previa autorización)</li>
+                    <li>Realización de estudios de mercado y análisis de comportamiento</li>
+                    <li>Desarrollo de nuevos servicios y funcionalidades</li>
+                    <li>Personalización de la experiencia del usuario</li>
+                </ul>
+                
+                <div class="compliance-notice">
+                    <h4>Consentimiento para Finalidades Secundarias</h4>
+                    <p>De acuerdo con el artículo 10° del Reglamento de la Ley N° 29733, el tratamiento de datos para finalidades secundarias requiere consentimiento previo, el cual puede ser revocado en cualquier momento sin afectar la prestación de los servicios principales.</p>
+                </div>
+            </div>
+
+            <!-- Sección 5: Transferencia de datos personales a terceros -->
+            <div class="legal-section">
+                <h2>5. Transferencia de Datos Personales</h2>
+                
+                <p>Conecta Mudanzas podrá transferir sus datos personales a los siguientes terceros:</p>
+                
+                <h3>5.1 Proveedores de Servicios</h3>
+                <ul>
+                    <li><strong>Proveedores de servicios de mudanza:</strong> Para la coordinación y ejecución del servicio solicitado</li>
+                    <li><strong>Entidades financieras:</strong> Para el procesamiento de pagos y cobranzas</li>
+                    <li><strong>Proveedores tecnológicos:</strong> Para el almacenamiento y procesamiento de datos</li>
+                    <li><strong>Empresas de análisis de datos:</strong> Para mejorar nuestros servicios</li>
+                </ul>
+                
+                <h3>5.2 Transferencias Internacionales</h3>
+                <p>En caso de transferencias internacionales de datos, Conecta Mudanzas garantiza que se realizarán a países que proporcionen un nivel adecuado de protección de datos o contaremos con las garantías necesarias según lo establecido en el artículo 12° de la Ley N° 29733.</p>
+            </div>
+
+            <!-- Sección 6: Plazos de conservación de los datos -->
+            <div class="legal-section">
+                <h2>6. Plazos de Conservación</h2>
+                
+                <p>Conservaremos sus datos personales durante el tiempo necesario para cumplir con las finalidades para las que fueron recabados y para atender a las responsabilidades legales y contractuales. Los plazos específicos son:</p>
+                
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Tipo de Datos</th>
+                            <th>Plazo de Conservación</th>
+                            <th>Base Legal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Datos de usuarios activos</td>
+                            <td>Durante la vigencia de la relación y 5 años posteriores</td>
+                            <td>Código Civil Peruano, Ley N° 29733</td>
+                        </tr>
+                        <tr>
+                            <td>Datos contables y tributarios</td>
+                            <td>6 años desde la última operación</td>
+                            <td>Código Tributario (Art. 44°)</td>
+                        </tr>
+                        <tr>
+                            <td>Datos para fines comerciales</td>
+                            <td>Hasta la revocación del consentimiento</td>
+                            <td>Ley N° 29733 (Art. 13°)</td>
+                        </tr>
+                        <tr>
+                            <td>Registros de transacciones</td>
+                            <td>10 años</td>
+                            <td>Ley N° 29667 (Ley del Sistema de Pagos)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Sección 7: Derechos ARCO (Acceso, Rectificación, Cancelación, Oposición) -->
+            <div class="legal-section">
+                <h2>7. Derechos ARCO</h2>
+                
+                <p>De conformidad con la Ley N° 29733, usted tiene derecho a:</p>
+                
+                <div class="definition-box">
+                    <h4>Derechos ARCO</h4>
+                    <p><strong>Acceso:</strong> Conocer qué datos personales tenemos sobre usted y cómo los tratamos.</p>
+                    <p><strong>Rectificación:</strong> Actualizar o modificar sus datos personales si son inexactos o incompletos.</p>
+                    <p><strong>Cancelación:</strong> Solicitar la eliminación de sus datos personales de nuestros bancos de datos.</p>
+                    <p><strong>Oposición:</strong> Oponerse al tratamiento de sus datos personales para fines específicos.</p>
+                </div>
+                
+                <h3>7.1 Procedimiento para Ejercer sus Derechos ARCO</h3>
+                <p>Para ejercer sus derechos ARCO, deberá presentar una solicitud por escrito dirigida a nuestro Responsable de Protección de Datos, la cual debe contener:</p>
+                <ul>
+                    <li>Nombres y apellidos completos del titular</li>
+                    <li>Número de documento de identidad</li>
+                    <li>Descripción clara y precisa de los datos sobre los que se ejerce el derecho</li>
+                    <li>Dirección de correo electrónico para notificaciones</li>
+                    <li>Documento que acredite su identidad</li>
+                </ul>
+                
+                <p>Conecta Mudanzas dispondrá de un plazo máximo de veinte (20) días hábiles para responder a su solicitud, el cual podrá ser ampliado por diez (10) días hábiles adicionales previa notificación.</p>
+            </div>
+
+            <!-- Sección 8: Medidas de seguridad implementadas -->
+            <div class="legal-section">
+                <h2>8. Medidas de Seguridad</h2>
+                
+                <p>Conecta Mudanzas implementa medidas de seguridad técnicas, organizativas y legales apropiadas para garantizar la protección de sus datos personales, incluyendo:</p>
+                
+                <ul>
+                    <li>Encriptación de datos sensibles durante su transmisión y almacenamiento</li>
+                    <li>Control de acceso mediante autenticación de múltiples factores</li>
+                    <li>Monitoreo continuo de nuestros sistemas para detectar accesos no autorizados</li>
+                    <li>Procedimientos regulares de backup y recuperación ante desastres</li>
+                    <li>Capacitación permanente del personal en protección de datos personales</li>
+                </ul>
+                
+                <p>Estas medidas cumplen con los estándares de seguridad establecidos en el Título IV del Reglamento de la Ley N° 29733.</p>
+            </div>
+
+            <!-- Sección 9: Uso de Cookies -->
+            <div class="legal-section">
+                <h2>9. Cookies y Tecnologías Similares</h2>
+                
+                <p>Nuestra plataforma utiliza cookies y tecnologías de seguimiento para mejorar la experiencia del usuario, analizar el tráfico y personalizar contenido. Para información detallada sobre el uso de cookies, consulte nuestra Política de Cookies disponible en https://www.conectamudanzas.pe/cookies</p>
+            </div>
+
+            <!-- Sección de Contacto para temas de privacidad -->
+            <div class="contact-section">
+                <h3>Contacto y Responsable de Protección de Datos</h3>
+                <p>Para cualquier consulta, queja o reclamo relacionado con esta Política de Privacidad o para ejercer sus derechos ARCO, puede contactar con nuestro Responsable de Protección de Datos:</p>
+                
+                <p><strong>Dirección postal:</strong><br>
+                CONECTA MUDANZAS S.A.C.<br>
+                Attn: Responsable de Protección de Datos Personales<br>
+                Av. Javier Prado Este 1235, San Isidro<br>
+                Lima, Perú</p>
+                
+                <p><strong>Correo electrónico:</strong> proteccion.datos@conectamudanzas.pe</p>
+                <p><strong>Teléfono:</strong> (01) 700-1234</p>
+                
+                <p>También tiene derecho a presentar una queja ante la Autoridad Nacional de Protección de Datos Personales si considera que sus derechos han sido vulnerados.</p>
+            </div>
+
+            <div class="footer">
+                <p>Este documento ha sido redactado conforme a lo dispuesto en la Ley N° 29733, Ley de Protección de Datos Personales, y su Reglamento aprobado por Decreto Supremo N° 003-2013-JUS, así como por las disposiciones de la Autoridad Nacional de Protección de Datos Personales.</p>
+            </div>
+
+            <a href="#" onclick="window.close(); return false;" class="back-button">Cerrar y Volver al Registro</a>
+        </div>
+    </div>
+
+    <!-- Footer: Pie de página con logo, enlaces y copyright -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-truck-moving"></i>
+                    <span>Conecta Mudanzas</span>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#">Nuestro Proceso</a></li>
+                    <li><a href="#">Servicios</a></li>
+                    <li><a href="#">Testimonios</a></li>
+                    <li><a href="#">Preguntas Frecuentes</a></li>
+                    <li><a href="terminos-condiciones.html">Términos y Condiciones</a></li>
+                    <li><a href="Politicas.html">Política de Privacidad</a></li>
+                </ul>
+                <div class="copyright">
+                    &copy; 2025 Conecta Mudanzas. Todos los derechos reservados.
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
